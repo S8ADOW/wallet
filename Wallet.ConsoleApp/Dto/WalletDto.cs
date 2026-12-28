@@ -1,4 +1,4 @@
-namespace Wallet.Consoleapp.Dto;
+namespace Wallet.ConsoleApp.Dto;
 
 public class WalletDto
 {

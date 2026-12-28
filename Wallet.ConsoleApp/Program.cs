@@ -1,7 +1,7 @@
 ﻿using System.Data;
 using Microsoft.Data.SqlClient;
-using Wallet.Consoleapp.Services;
-using Wallet.Consoleapp.Dto;
+using Wallet.ConsoleApp.Services;
+using Wallet.ConsoleApp.Dto;
 
 
 WalletService walletService = new();

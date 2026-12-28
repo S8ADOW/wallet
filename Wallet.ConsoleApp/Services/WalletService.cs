@@ -1,9 +1,9 @@
 using Dapper;
 using Microsoft.Data.SqlClient;
 using System.Data;
-using Wallet.Consoleapp.Dto;
+using Wallet.ConsoleApp.Dto;
 
-namespace Wallet.Consoleapp.Services;
+namespace Wallet.ConsoleApp.Services;
 
 public class WalletService
 {
